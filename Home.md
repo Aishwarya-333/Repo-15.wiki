@@ -81,7 +81,7 @@ Layer 3 is used for projecting edge detected image, it is the image perceived by
 same as positioning our hand during drawing. As it keeps on comparing the drawn image with the actual image hence this approach is feasible in
 avoiding any discrepancy occurred during drawing.
 
-
+![](https://lh3.googleusercontent.com/-ouMk4NGN9qo/YARq3mNt8KI/AAAAAAAAADo/IBwBL02xilM74xZIWWrXJ_Z2aQIxkxf5ACLcBGAsYHQ/h120/IMG_20210117_221657.jpg)
 
 
 
@@ -104,6 +104,7 @@ system will begin spraying the color. The sprayed position and sprayed shape is 
 the depiction to the computer. Computer compares the sprayed image with the desired pattern which helps in keeping track of the working of the
 system. A flowchart is depicted below in figure 3 which explains the processing of this system.
 
+![](https://lh3.googleusercontent.com/-ibsLOiuFEGo/YARo_Oogf4I/AAAAAAAAADU/4DlTO7KKWP4s6Id9NDYGz2fS2-3w5sDCwCLcBGAsYHQ/h120/IMG_20210117_220903.jpg)
 
 # 4. SYSTEM DESIGN
 
@@ -111,12 +112,17 @@ system. A flowchart is depicted below in figure 3 which explains the processing 
 The system is designed to perform traditional painting using open source framework with contemporary tools to create human drawing
 environment like situation. The flowchart for accomplishing such task is explained below
 
+![](https://lh3.googleusercontent.com/-m1rNR-MYP30/YARo790X4sI/AAAAAAAAADM/ob5ldsEMoisQp3VROnbZT6etmsrDbkicQCLcBGAsYHQ/h120/IMG_20210117_220527.jpg)
+
 ## 4.2 SYSTEM ARCHITECTURE:
 
 The system architecture is described in two parts i.e. software architecture and physical architecture. Figure 4 depicts physical architecture of
 the system whereas figure 5 is software architecture of the system. Lower part of figure 4 depicts position of haptic device and optical sensor. Upper
 part shows the system control through computer. There connection is through a wireless medium.
+ ![](https://lh3.googleusercontent.com/-N8H_0WvOOt8/YARo9AsDuNI/AAAAAAAAADQ/r7zQ1-xffC8Iwk1KB5ymoVkvmx88Qp9jACLcBGAsYHQ/h120/IMG_20210117_220710.jpg)
 
+
+ ![](https://lh3.googleusercontent.com/-fdLGm4BO94g/YARj3EQAIYI/AAAAAAAAACo/GJzABZNHvCgZuiD5lOFj47_B95uFgy7FQCLcBGAsYHQ/h120/IMG_20210117_213811.jpg)
 
 Figure 5 shows the processing of designed system.It shows the way input is given to the system,processing of that input like edge detection,giving
 commands to agent for spraying color etc. and output of the system.
@@ -133,6 +139,8 @@ on the instructions in the Arduino the agent move accordingly and sprinkles colo
 the haptic device in case of any problem occurred during its runtime.
 
 
+![](https://lh3.googleusercontent.com/-fi-Qhs_qOrQ/YARj8J8D2lI/AAAAAAAAACw/8cVyf4-E4Ss_YlFHGe87Hrbd0tDnztpKgCLcBGAsYHQ/h120/IMG_20210117_213327.jpg)
+
 # 5. RESULT & EXPERIMENTS
 In this experiment we used haptic device with a sprinkler surmounted on it to draw the Rangoli. An image of Rangoli was given as input to the
 system. The figure 7(a) shows browsed image of Rangoli, figure 7(b) shows edge detected image, figure 7(c) shows partial coloring by the agent
@@ -142,7 +150,7 @@ that it sticks to the canvas, avoiding spreading of the color due the movements 
 Comparison between layer 1 and layer 3 can be easily being seen in figure 7(c). Red color shows the actual painting where as white color shows the
 remaining one. Figure 7(d) shows completion of the task as entire edge detected image became red.
 
-
+![](https://lh3.googleusercontent.com/-tsj1_bIIO6Q/YARmkMjOY6I/AAAAAAAAADA/o3WJcWCWKOc5aO8D3i9BeyUXWq54POARACLcBGAsYHQ/h120/IMG_20210117_215857.jpg)
 
 #  6. CONCLUSION AND FUTURE WORK
 Focus of the work was to design a system which is capable of doing automated painting using haptic devices. Result shows that such system will be
@@ -170,5 +178,6 @@ Network, Volume 3, Issue 6 (online), 2014
 on 10
 th Jan. 2015.
 
+https://www.youtube.com/
 
-
+[https://www.youtube.com](https://youtu.be/H-t4clUAR34)
